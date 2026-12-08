@@ -2,7 +2,7 @@
 
 Portal web integrado voltado para rotina fitness, reunindo gestão de treinos, calistenia, receitas, agenda nutricional, mapa de locais saudáveis e guia de alongamentos. Desenvolvido para a disciplina **Construção de Páginas Web (CW1)** — expandido na **N2** com **Bootstrap 5.3.9**.
 
-**Acesso online (GitHub Pages):** https://cauadan.github.io/Ecosistema-fitness-CW1/
+**Acesso online (GitHub Pages):** https://EduardoAmaro04.github.io/Ecosistema-fitness-CW1/
 
 ## Módulos do Sistema
 
